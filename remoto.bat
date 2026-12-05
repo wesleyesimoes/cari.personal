@@ -41,5 +41,3 @@ echo RustDesk ID: %rustdesk_id%
 REM Show the value of the Password Variable
 echo Password: %rustdesk_pw%
 echo ...............................................
-
-pause
